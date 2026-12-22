@@ -1,5 +1,7 @@
 # A Robust Feature Downsampling Module for Remote Sensing Visual Tasks [TGRS 2023]
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This is the official Pytorch/Pytorch implementation of the paper: <br/>
 > [**A Robust Feature Downsampling Module for Remote Sensing Visual Tasks**](https://ieeexplore.ieee.org/document/10142024)      
 > Wei Lu; Si-Bao Chen; Jin Tang; Chris H. Q. Ding; Bin Luo        
